@@ -37,10 +37,18 @@ jobs:
         uses: softprops/action-gh-release@v2
         with:
           tag_name: latest
-          name: خُطوة – latest build
+          name: "Khatwa · خُطوة (latest test build)"
           prerelease: true
           make_latest: false
           body: |
+            An early test version of Khatwa, the Arabic app that introduces children up to 6 to Islam and gives them short thinking activities.
+
+            **Install**
+            1. Download **Khatwa.apk** below on an Android phone (8.0 or later).
+            2. Open it and allow installs from your browser when Android asks.
+            3. Choose the child's age, then record a surah in your own voice.
+
+            A newer build installs over this one and keeps the garden and recordings. The religious content has not yet been reviewed by a qualified person.
+
             Built from ${{ github.sha }}.
-            Download **Khatwa.apk** on your Android phone and open it to install.
           files: Khatwa.apk
